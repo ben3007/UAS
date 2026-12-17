@@ -1,0 +1,40 @@
+/* =========================================================
+   OPTIKDAYS - Custom Stylesheet
+   Dipakai bersama Tailwind CSS (CDN)
+   ========================================================= */
+
+/* 1. Tipografi Utama */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.font-heading {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.08em;
+}
+
+/* 2. Badge Ranking Produk (Katalog index.php) */
+.rank-badge-1 {
+    background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
+    color: #fff;
+}
+
+.rank-badge-2 {
+    background: linear-gradient(135deg, #9CA3AF 0%, #6B7280 100%);
+    color: #fff;
+}
+
+.rank-badge-3 {
+    background: linear-gradient(135deg, #B45309 0%, #78350F 100%);
+    color: #fff;
+}
+
+.rank-badge-default {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+/* 3. Efek Hover Kartu Produk */
+.product-card:hover .product-img {
+    transform: scale(1.04);
+}
